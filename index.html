@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Swapping Simulation</title>
+</head>
+<body>
+
+<h2>Swapping Simulation</h2>
+
+<button onclick="openApp()">Open App</button>
+
+<p id="ram"></p>
+<p id="disk"></p>
+
+<script>
+let ram = ["Browser","Game","Music"];
+let disk = [];
+
+function openApp(){
+    if(ram.length >= 3){
+        let moved = ram.shift();
+        disk.push(moved);
+        alert(moved + " moved to disk (swapped out)");
+    }
+
+    ram.push("New App");
+
+    document.getElementById("ram").innerHTML = "RAM: " + ram.join(", ");
+    document.getElementById("disk").innerHTML = "Disk: " + disk.join(", ");
+}
+
+document.getElementById("ram").innerHTML = "RAM: " + ram.join(", ");
+document.getElementById("disk").innerHTML = "Disk: " + disk.join(", ");
+</script>
+
+</body>
+</html
